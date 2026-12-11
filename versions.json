@@ -9,7 +9,9 @@
   "lastline_ads": {
     "interstitialFromRun": 1,
     "interstitialFromLevel": 8,
-    "cooldownSeconds": 60,
+    "cooldownSeconds": 30,
+    "interstitialMinIntervalSeconds": 30,
+    "interstitialWinsBetween": 2,
     "sessionGraceSeconds": 30,
     "afterRewardedSeconds": 30,
     "bannerFromLevel": 9999,
