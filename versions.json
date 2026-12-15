@@ -1,5 +1,5 @@
 {
-  "_readme": "Latest LIVE store version per app, read by each app's Update available prompt. Bump android/ios only after that release is live in the store; set min to force an update below that version. lastline_ads = Last Line ad frequency (2.2.4+, see Assets/_Game/Scripts/Meta/AdTuning.cs). lastline_events = Last Line limited events (2.3.3+): halloween on/off inside its date window (Oct 30 15:55 - Nov 3 15:55 UTC); halloweenEnd (ISO UTC) extends the end.",
+  "_readme": "Latest LIVE store version per app, read by each app's Update available prompt. Bump android/ios only after that release is live in the store; set min to force an update below that version. lastline_ads = Last Line ad frequency (2.2.4+, see Assets/_Game/Scripts/Meta/AdTuning.cs). lastline_events = Last Line limited events (2.3.3+): halloween on/off inside its date window (Oct 30 15:55 - Nov 3 15:55 UTC); halloweenEnd (ISO UTC) extends the end. slideways_ads = Slideways ad pacing (1.0.1+, see Assets/_Game/Scripts/Services/AdPacing.cs): everyRuns 1-20, minPlaySeconds 0-3600, rewardedGapSeconds 0-1800, maxPerHour 0-6; missing keys keep the app defaults.",
   "lastline": {
     "android": "3.1.0",
     "ios": "3.1.0",
@@ -48,5 +48,11 @@
     "android": "1.2.1",
     "ios": "0",
     "min": "0"
+  },
+  "slideways_ads": {
+    "everyRuns": 3,
+    "minPlaySeconds": 480,
+    "rewardedGapSeconds": 180,
+    "maxPerHour": 2
   }
 }
