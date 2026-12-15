@@ -50,9 +50,9 @@
     "min": "0"
   },
   "slideways_ads": {
-    "everyRuns": 3,
-    "minPlaySeconds": 480,
-    "rewardedGapSeconds": 180,
-    "maxPerHour": 2
+    "everyRuns": 2,
+    "minPlaySeconds": 300,
+    "rewardedGapSeconds": 120,
+    "maxPerHour": 10
   }
 }
